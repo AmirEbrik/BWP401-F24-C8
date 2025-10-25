@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <msta charset="UTF-8">
+        <msta nams="viewport" content="width=device-width, initial-scale=1.0">
+            <title>دليل الفعاليات المحلية</title>
+            <!-- Bootstrap CSS -->
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+            <!-- Bootstrap Icons -->
+            <link rel="stylesheet"
+                href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+            <!-- Tajawal Font from Google Fonts -->
+            <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap"
+                rel="stylesheet">
+            <!-- Custom CSS -->
+            <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">فعالياتنا الخضراء</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="events.html">الفعاليات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">عن المنصة</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">اتصل بنا</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-slider mb-5">
+        <div id="featuredEvents" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#featuredEvents" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#featuredEvents" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#featuredEvents" data-bs-slide-to="2"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active"
+                    style="background-image: url('https://picsum.photos/id/30/1200/400');">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+                        <h3>مهرجان الثقافة والفنون</h3>
+                        <p>من 15 إلى 20 أكتوبر في حديقة المدينة</p>
+                        <a href="event.html" class="btn btn-success">تفاصيل أكثر</a>
+                    </div>
+                </div>
+                <div class="carousel-item" style="background-image: url('https://picsum.photos/id/27/1200/400');">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+                        <h3>ماراثون المدينة السنوي</h3>
+                        <p>22 أكتوبر - انضم لآلاف المشاركين</p>
+                        <a href="event.html" class="btn btn-success">تفاصيل أكثر</a>
+                    </div>
+                </div>
+                <div class="carousel-item" style="background-image: url('https://picsum.photos/id/24/1200/400');">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+                        <h3>معرض الكتاب الدولي</h3>
+                        <p>من 5 إلى 15 نوفمبر في مركز المعارض</p>
+                        <a href="event.html" class="btn btn-success">تفاصيل أكثر</a>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#featuredEvents" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#featuredEvents" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+
+    <section class="container mb-5">
+        <h2 class="text-center mb-4">أعضاء الفريق</h2>
+        <p class="text-center mb-4">
+            لمعرفة المزيد عن الفريق ورؤيتنا، تفضل بزيارة <a href="about.html">صفحة عن المنصة</a>.
+        </p>
+        <div class="table-responsive">
+            <table class="table table-bordered text-center">
+                <thead class="table-light">
+                    <tr>
+                        <th>الاسم</th>
+                        <th>اسم المستخدم</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>مصطفى أمير ابريق</td>
+                        <td>mustafa_amir_294127</td>
+                    </tr>
+                    <tr>
+                        <td>بشار شبيب</td>
+                        <td>bashar_307607</td>
+                    </tr>
+                    <tr>
+                        <td>فراس السمين</td>
+                        <td>feras_288664</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="container my-5">
+        <h2 class="text-center mb-4">تصفح الفعاليات حسب التصنيف</h2>
+        <div class="d-flex flex-wrap justify-content-center">
+            <a href="events.html?category=ثقافي" class="btn btn-outline-success category-badge">ثقافي</a>
+            <a href="events.html?category=رياضي" class="btn btn-outline-success category-badge">رياضي</a>
+            <a href="events.html?category=موسيقي" class="btn btn-outline-success category-badge">موسيقي</a>
+            <a href="events.html?category=عائلي" class="btn btn-outline-success category-badge">عائلي</a>
+            <a href="events.html?category=تعليمي" class="btn btn-outline-success category-badge">تعليمي</a>
+            <a href="events.html?category=تطوعي" class="btn btn-outline-success category-badge">تطوعي</a>
+            <a href="events.html?category=تجاري" class="btn btn-outline-success category-badge">تجاري</a>
+            <a href="events.html?category=ترفيهي" class="btn btn-outline-success category-badge">ترفيهي</a>
+        </div>
+    </section>
+
+    <section class="container mb-5">
+        <h2 class="text-center mb-4">آخر الفعاليات</h2>
+        <div class="row">
+            <div class="col-md-6 col-lg-4 mb-4">
+                <div class="card event-card">
+                    <img src="https://picsum.photos/400/200?random=1" class="card-img-top event-img" alt="حفل موسيقي">
+                    <div class="card-body">
+                        <span class="badge bg-success mb-2">موسيقي</span>
+                        <h5 class="card-title">حفل فرقة المدينة الموسيقية</h5>
+                        <p class="card-text">استمتع بأمسية موسيقية رائعة مع فرقة المدينة في مسرح دار الأوبرا.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <small class="text-muted">18 أكتوبر 2023</small>
+                            <a href="event.html" class="btn btn-sm btn-outline-success">تفاصيل</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 mb-4">
+                <div class="card event-card">
+                    <img src="https://picsum.photos/400/200?random=2" class="card-img-top event-img" alt="ورشة عمل">
+                    <div class="card-body">
+                        <span class="badge bg-success mb-2">تعليمي</span>
+                        <h5 class="card-title">ورشة تطوير الويب للمبتدئين</h5>
+                        <p class="card-text">ورشة عملية لتعلم أساسيات تطوير الويب باستخدام HTML, CSS و JavaScript.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <small class="text-muted">22 أكتوبر 2023</small>
+                            <a href="event.html" class="btn btn-sm btn-outline-success">تفاصيل</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 mb-4">
+                <div class="card event-card">
+                    <img src="https://picsum.photos/400/200?random=3" class="card-img-top event-img" alt="بطولة كرة سلة">
+                    <div class="card-body">
+                        <span class="badge bg-success mb-2">رياضي</span>
+                        <h5 class="card-title">البطولة المحلية لكرة السلة</h5>
+                        <p class="card-text">شاهد أفضل الفرق المحلية تتنافس على لقب بطولة المدينة لكرة السلة.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <small class="text-muted">25 أكتوبر 2023</small>
+                            <a href="event.html" class="btn btn-sm btn-outline-success">تفاصيل</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card event-card">
+                    <img src="https://picsum.photos/400/200?random=4" class="card-img-top event-img" alt="معرض فني">
+                    <div class="card-body">
+                        <span class="badge bg-success mb-2">ثقافي</span>
+                        <h5 class="card-title">معرض الفن التشكيلي المعاصر</h5>
+                        <p class="card-text">استكشف أحدث الأعمال الفنية لفنانين محليين ودوليين في معرض الفن التشكيلي.
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <small class="text-muted">28 أكتوبر 2023</small>
+                            <a href="event.html" class="btn btn-sm btn-outline-success">تفاصيل</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card event-card">
+                    <img src="https://picsum.photos/400/200?random=5" class="card-img-top event-img" alt="مهرجان طعام">
+                    <div class="card-body">
+                        <span class="badge bg-success mb-2">عائلي</span>
+                        <h5 class="card-title">مهرجان المأكولات العالمية</h5>
+                        <p class="card-text">تذوق أطباق من مختلف أنحاء العالم في مهرجان الطعام السنوي بالمدينة.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <small class="text-muted">2 نوفمبر 2023</small>
+                            <a href="event.html" class="btn btn-sm btn-outline-success">تفاصيل</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card event-card">
+                    <img src="https://picsum.photos/400/200?random=6" class="card-img-top event-img" alt="ندوة تطوعية">
+                    <div class="card-body">
+                        <span class="badge bg-success mb-2">تطوعي</span>
+                        <h5 class="card-title">ندوة العمل التطوعي وأثره المجتمعي</h5>
+                        <p class="card-text">نقاش مفتوح حول أهمية العمل التطوعي ودوره في بناء المجتمعات.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <small class="text-muted">5 نوفمبر 2023</small>
+                            <a href="event.html" class="btn btn-sm btn-outline-success">تفاصيل</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-4">
+            <a href="events.html" class="btn btn-success">عرض جميع الفعاليات</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-md-6 mb-4">
+                    <h5>فعالياتنا الخضراء</h5>
+                    <p>منصة شاملة للتعرف على الفعاليات والأنشطة المحلية في مختلف المحافظات السورية الخضراء. اكتشف
+                        الأحداث القادمة وساهم في مجتمعك!</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6 mb-4">
+                    <h5>اتصل بنا</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="bi bi-geo-alt ms-2"></i>شارع الحلبوني، دمشق، سورية</li>
+                        <li><i class="bi bi-telephone ms-2"></i><span style="direction: ltr; unicode-bidi: embed;">+963
+                                912 345 678</span></li>
+                        <li><i class="bi bi-envelope ms-2"></i>info@ourgreenevents.com.sy</li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <div class="row text-center">
+                <p>&copy; 2025 فعالياتنا الخضراء. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
